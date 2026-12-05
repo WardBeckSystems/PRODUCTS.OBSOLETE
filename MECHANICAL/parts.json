@@ -1,0 +1,85 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "QSP-BOTTOM",
+   "name": "Bottom Panel",
+   "catalogue": "BOTTOM PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "QSP-2"
+  },
+  {
+   "part": "QSP-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "QSP-2"
+  },
+  {
+   "part": "QSP-INS",
+   "name": "Main Board INSULATOR",
+   "catalogue": "MAIN BOARD INSULATOR",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "QSP-2"
+  },
+  {
+   "part": "QSP-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "QSP-2"
+  },
+  {
+   "part": "R257M1",
+   "name": "R257 Endbell",
+   "catalogue": "R257 ENDBELL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R257"
+  },
+  {
+   "part": "R257M10",
+   "name": "R257-2 Slide Switch Plate",
+   "catalogue": "R257-2 SLIDE SWITCH PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R257"
+  },
+  {
+   "part": "R257M2",
+   "name": "R257 Bottom Pan",
+   "catalogue": "R257 BOTTOM PAN",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R257"
+  },
+  {
+   "part": "R257M7",
+   "name": "R257-2 Rear Panel",
+   "catalogue": "R257-2 REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "R257"
+  },
+  {
+   "part": "R257M8",
+   "name": "R257-2 Body",
+   "catalogue": "R257-2 BODY",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R257"
+  },
+  {
+   "part": "R257M9",
+   "name": "R257-2 Premic Shield",
+   "catalogue": "R257-2 PREMIC SHIELD",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "R257"
+  }
+ ]
+}
